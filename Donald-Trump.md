@@ -2,6 +2,7 @@
 # **Donald Trump**
 
 **Sprite Type:** _Player_
+
 **Health:** _1 Health_, _3 Lives_
 
 Donald J. Trump is a man with an attitude. 

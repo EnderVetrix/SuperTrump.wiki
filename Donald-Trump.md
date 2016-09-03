@@ -1,6 +1,8 @@
 
 # **Donald Trump**
 
+![](SuperTrump/Donald Trump.png)
+
 **Sprite Type:** _Player_
 
 **Health:** _1 Health_, _3 Lives_

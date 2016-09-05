@@ -1,7 +1,7 @@
 
 # **Donald Trump**
 
-![](https://github.com/EnderVetrix/SuperTrump/blob/Sprites/Donald%20Trump.png)
+![Donald Trump](https://github.com/EnderVetrix/SuperTrump/blob/Sprites/donald-trump-side.png)
 
 **Sprite Type:** _Player_
 
